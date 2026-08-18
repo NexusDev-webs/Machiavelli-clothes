@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Machiavelli — Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <script src="loader.js"></script>
+
+  <nav>
+    <div class="nav-left">
+      <a href="home.html" class="nav-logo">Machiavelli</a>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="story.html">Story</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+    <div class="nav-actions">
+      <a href="collection.html" class="btn-secondary nav-collection-link">Collection</a>
+      <button type="button" class="cart-link" id="cartToggle">Cart <span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </nav>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <div class="cart-panel" id="cartPanel" aria-live="polite">
+    <div class="cart-panel-head">
+      <h3>Your Cart</h3>
+      <button type="button" class="cart-close" id="closeCart" aria-label="Close cart">×</button>
+    </div>
+    <div id="cartItems">
+      <div class="cart-empty">Your cart is empty. Add a piece from the collection.</div>
+    </div>
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">EGP 0</strong>
+    </div>
+    <button type="button" class="btn-primary checkout-btn" id="checkoutButton" disabled>Buy on WhatsApp</button>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT — unified, single professional layout
+  ═══════════════════════════════════════════ -->
+  <section id="contact" class="contact-page">
+    <div class="contact-hero">
+      <div class="section-label" style="justify-content:center;">Get in Touch</div>
+      <h1 class="section-title">Let's Talk</h1>
+      <p class="contact-hero-p">Have a question, a custom idea, or ready to order? One message is all it takes — we reply fast.</p>
+    </div>
+
+    <!-- Primary action: phone / WhatsApp number, front and center -->
+    <div class="phone-display">
+      <div class="phone-lbl">Phone / WhatsApp</div>
+      <a href="tel:+201229444626" class="phone-num">+20 12 29444626</a>
+    </div>
+
+    <!-- Isometric social icon card — WhatsApp, Phone, Instagram -->
+    <div class="social-iso-card">
+      <ul>
+        <li class="social-iso-item">
+          <span></span><span></span><span></span>
+          <a href="https://wa.me/201229444626" target="_blank" aria-label="WhatsApp">
+            <svg class="social-iso-svg" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+              <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224-99.6 224-222 0-59.3-25.2-115-67-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path>
+            </svg>
+          </a>
+          <div class="social-iso-text">WhatsApp</div>
+        </li>
+        <li class="social-iso-item">
+          <span></span><span></span><span></span>
+          <a href="tel:+201229444626" aria-label="Call">
+            <svg class="social-iso-svg" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+              <path d="M493.4 24.6l-104-24c-11.3-2.6-22.9 3.3-27.5 13.9l-48 112c-4.2 9.8-1.4 21.3 6.9 28l60.6 49.6c-36 76.7-98.9 140.5-177.2 177.2l-49.6-60.6c-6.8-8.3-18.2-11.1-28-6.9l-112 48C3.9 366.5-2 378.1.6 389.4l24 104C27.1 504.2 36.7 512 48 512c256.1 0 464-207.5 464-464 0-11.2-7.7-20.9-18.6-23.4z"></path>
+            </svg>
+          </a>
+          <div class="social-iso-text">Call</div>
+        </li>
+        <li class="social-iso-item">
+          <span></span><span></span><span></span>
+          <a href="https://instagram.com/machiavelli" target="_blank" aria-label="Instagram">
+            <svg class="social-iso-svg" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+              <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path>
+            </svg>
+          </a>
+          <div class="social-iso-text">Instagram</div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Info strip: WhatsApp / Instagram / Location as three clean cards -->
+    <div class="contact-info-grid">
+      <a href="https://wa.me/201229444626" class="contact-info-card" target="_blank">
+        <div class="contact-info-label">WhatsApp</div>
+        <div class="contact-info-value">+20 12 29444626</div>
+        <div class="contact-info-note">Order directly — fastest response</div>
+      </a>
+      <a href="https://instagram.com/machiavelli" class="contact-info-card" target="_blank">
+        <div class="contact-info-label">Instagram</div>
+        <div class="contact-info-value">@machiavelli</div>
+        <div class="contact-info-note">Lookbooks, drops, and behind-the-scenes</div>
+      </a>
+      <div class="contact-info-card contact-info-card-static">
+        <div class="contact-info-label">Location</div>
+        <div class="contact-info-value">🇪🇬 Egypt</div>
+        <div class="contact-info-note">Cairo · Ships Nationwide</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <div class="cta-band">
+    <h2>Power Dresses the Bold</h2>
+    <p>Don't wait — drops are limited. Order yours today.</p>
+    <div class="cta-band-actions">
+      <a href="https://wa.me/201229444626?text=Hi Machiavelli! I want to place an order." class="cta-btn-dark" target="_blank">💬 Order on WhatsApp</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-row">
+      <div class="footer-brand">
+        <div class="footer-logo" style="font-family:var(--font-display);font-size:1.15rem;letter-spacing:0.12em;color:var(--muted);">MACHIAVELLI</div>
+        <div class="footer-note">Power dresses the bold · Cairo, Egypt 🇪🇬</div>
+      </div>
+      <a href="https://machiavelli.b3na.com/" class="footer-link" target="_blank">machiavelli.b3na.com</a>
+    </div>
+  </footer>
+
+  <script src="cart.js"></script>
+  <script src="nav-mobile.js"></script>
+  <script src="product-zoom.js"></script>
+</body>
+</html>
